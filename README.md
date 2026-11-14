@@ -2,6 +2,9 @@ Here, you'll find posts on recent updates to what is changing on [langapp.ch](la
 
 If you have any feedback, questions or bugs to report, please send them to admin*(at)*langapp.ch (replace the *(at)* with @). 
 
+- ### *14.11.2026*
+  It's been a while! You might have realized that the website was quickly down for some updates a few days ago, but it is back up and running! I now added one more lesson about the verb **wölle** (*to want*). But more importantly, I went over the old lessons and fixed some errors I realized I made. One of those errors actually prevented one lesson from showing up, so there's a lesson called *Talk About Languages* that I made a while ago but is now technically also new because it was hidden for all that time. I also fixed some grammatical errors and some errors in some explanations I made. Apologies, and enjoy! I hope to be back soon with a few more lessons.
+
 - ### *19.09.2026*
   I managed to write three new lessons, mostly focused on hobbies, sports and going out. The third one proved to be a bit complicated, but I hope it should be insightful. Enjoy!
 
